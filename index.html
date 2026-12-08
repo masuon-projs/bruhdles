@@ -150,6 +150,25 @@
             white-space: nowrap;
         }
 
+
+        /* Genre badges */
+        .game-category { border-radius:999px; padding:3px 10px; font-size:13px; font-weight:700; letter-spacing:.25px; line-height:1.4; white-space:nowrap; }
+        .genre-word { background:var(--word-bg); color:var(--word-text); border:1px solid var(--word-border); font-family:"Segoe Script","Brush Script MT",cursive; font-style:italic; }
+        .genre-geography { background:var(--geography-bg); color:var(--geography-text); border:1px solid var(--geography-border); font-family:Georgia,serif; }
+        .genre-ebk { background:var(--ebk-bg); color:var(--ebk-text); border:1px solid var(--ebk-border); font-family:"Trebuchet MS",sans-serif; }
+        .genre-trivia { background:var(--trivia-bg); color:var(--trivia-text); border:1px solid var(--trivia-border); font-family:"Trebuchet MS",sans-serif; font-weight:800; font-style:italic; }
+        .genre-puzzle { background:var(--puzzle-bg); color:var(--puzzle-text); border:1px solid var(--puzzle-border); font-family:"Courier New",monospace; }
+        .genre-cryptic { background:var(--cryptic-bg); color:var(--cryptic-text); border:1px solid var(--cryptic-border); font-family:Georgia,serif; font-style:italic; }
+        .genre-poetry { background:var(--poetry-bg); color:var(--poetry-text); border:1px solid var(--poetry-border); font-family:Georgia,serif; font-style:italic; }
+        .genre-scrans { background:var(--scrans-bg); color:var(--scrans-text); border:1px solid var(--scrans-border); font-family:"Trebuchet MS",sans-serif; font-weight:800; }
+        .genre-lol { background:var(--lol-bg); color:var(--lol-text); border:1px solid var(--lol-border); font-family:"Trebuchet MS",sans-serif; font-weight:800; }
+        .genre-other { background:var(--other-bg); color:var(--other-text); border:1px solid var(--other-border); font-family:"Trebuchet MS",sans-serif; }
+        .genre-word.genre-puzzle { background:linear-gradient(110deg,var(--word-bg) 0 50%,var(--puzzle-bg) 50% 100%); color:#fff0d8; border-color:#a99b79; }
+        .genre-trivia.genre-word { background:linear-gradient(110deg,var(--trivia-bg) 0 50%,var(--word-bg) 50% 100%); color:#f5e5ff; border-color:#a88bbd; }
+        .game-time { padding:5px 10px; border-radius:6px; font-size:12px; font-weight:800; letter-spacing:1px; white-space:nowrap; }
+        .time-midnight { background:var(--midnight-bg); border:1px solid var(--midnight-border); color:var(--midnight-text); }
+        .time-other { background:var(--other-time-bg); border:1px solid var(--other-time-border); color:var(--other-time-text); }
+
         @media (max-width: 600px) {
             body {
                 margin: 18px;
@@ -197,6 +216,20 @@
 
             --solo-accent: #f08d9c;
             --solo-bg: #4a303c;
+
+            /* Genre and reset-time palettes: edit these variables to customize badges */
+            --word-bg:#594a32; --word-text:#f6dfb4; --word-border:#b99a62;
+            --geography-bg:#513a2b; --geography-text:#edc49b; --geography-border:#a77a52;
+            --ebk-bg:#183f68; --ebk-text:#c3e2ff; --ebk-border:#579bd5;
+            --trivia-bg:#49345f; --trivia-text:#e4ceff; --trivia-border:#a987d1;
+            --puzzle-bg:#24534f; --puzzle-text:#bdf1e4; --puzzle-border:#65b9a7;
+            --cryptic-bg:#5a3448; --cryptic-text:#ffd0e1; --cryptic-border:#c4779b;
+            --poetry-bg:#51465f; --poetry-text:#e5d8ff; --poetry-border:#aa96d2;
+            --scrans-bg:#5a402d; --scrans-text:#ffd6ad; --scrans-border:#c28a5d;
+            --lol-bg:#343f70; --lol-text:#d2d9ff; --lol-border:#8292e0;
+            --other-bg:#3c4a50; --other-text:#d0dce0; --other-border:#8299a1;
+            --midnight-bg:#38245c; --midnight-text:#ead8ff; --midnight-border:#9a73d2;
+            --other-time-bg:#5a292d; --other-time-text:#ffc9c5; --other-time-border:#d66a68;
         }
 
         .sections-grid {
@@ -291,109 +324,94 @@
                 <h2>🐐 Goats 🗻</h2>
                 <div class="game-entry">
                     <img alt="Krillion" src="images/krillion.gif" />
-                    <a href="https://krillion.io/" target="_blank"><span class="game-name">Krillion</span><span
-                            class="game-category">EBK</span><span class="game-time">8PM</span></a>
+                    <a href="https://krillion.io/" target="_blank"><span class="game-name">Krillion</span><span class="game-category genre-ebk">EBK</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Connections" src="images/connections.gif" />
                     <a href="https://www.nytimes.com/games/connections" target="_blank"><span
-                            class="game-name">Connections</span><span class="game-category">Puzzle</span><span
-                            class="game-time">MIDNIGHT</span></a>
+                            class="game-name">Connections</span><span class="game-category genre-puzzle">Puzzle</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="LoLdle" src="images/loldle.gif" />
-                    <a href="https://loldle.net/" target="_blank"><span class="game-name">LoLdle</span><span
-                            class="game-category">League of Legends</span><span class="game-time">1AM</span></a>
+                    <a href="https://loldle.net/" target="_blank"><span class="game-name">LoLdle</span><span class="game-category genre-lol">League of Legends</span><span class="game-time time-other">1AM</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Minute Cryptic" src="images/minutecryptic.gif" />
                     <a href="https://www.minutecryptic.com/" target="_blank"><span class="game-name">Minute
-                            Cryptic</span><span class="game-category">Word/Puzzle</span><span
-                            class="game-time">MIDNIGHT</span></a>
+                            Cryptic</span><span class="game-category genre-word genre-puzzle">Word/Puzzle</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Daily Orbs" src="images/dailyorbs.gif" />
-                    <a href="https://dailyorbs.com/" target="_blank"><span class="game-name">Daily Orbs</span><span
-                            class="game-category">Trivia/Word</span><span class="game-time">5AM</span></a>
+                    <a href="https://dailyorbs.com/" target="_blank"><span class="game-name">Daily Orbs</span><span class="game-category genre-trivia genre-word">Trivia/Word</span><span class="game-time time-other">5AM</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Hundo" src="images/hundo.gif" />
-                    <a href="https://hundo.today/" target="_blank"><span class="game-name">Hundo</span><span
-                            class="game-category">Trivia</span><span class="game-time">MIDNIGHT</span></a>
+                    <a href="https://hundo.today/" target="_blank"><span class="game-name">Hundo</span><span class="game-category genre-trivia">Trivia</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Minellion" src="images/minellion.gif" />
-                    <a href="https://minellion.io/" target="_blank"><span class="game-name">Minellion</span><span
-                            class="game-category">Minecraft EBK</span><span class="game-time">7PM</span></a>
+                    <a href="https://minellion.io/" target="_blank"><span class="game-name">Minellion</span><span class="game-category genre-ebk">Minecraft EBK</span><span class="game-time time-other">7PM</span></a>
                 </div>
             </div>         
             <div class="section section-new">
                 <h2>👶 New or Deece 🍼</h2>
                 <div class="game-entry">
                     <img alt="Chainle" src="images/chainle.gif" />
-                    <a href="https://chainle.io/" target="_blank"><span class="game-name">Chainle</span><span
-                            class="game-category">Word</span><span class="game-time">MIDNIGHT</span></a>
+                    <a href="https://chainle.io/" target="_blank"><span class="game-name">Chainle</span><span class="game-category genre-word">Word</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Magnitudle" src="images/magnitudle.png" />
-                    <a href="https://magnitudle.com/" target="_blank"><span class="game-name">Magnitudle</span><span
-                            class="game-category">Trivia</span><span class="game-time">MIDNIGHT</span></a>
+                    <img alt="Magnitudle" src="images/magnitudle.gif" />
+                    <a href="https://magnitudle.com/" target="_blank"><span class="game-name">Magnitudle</span><span class="game-category genre-trivia">Trivia</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Targon Climb" src="images/targonclimb.png" />
-                    <a href="https://targonclimb.com/" target="_blank"><span class="game-name">Targon Climb</span><span
-                            class="game-category">LoL EBK</span><span class="game-time">MIDNIGHT</span></a>
+                    <img alt="Targon Climb" src="images/targonclimb.gif" />
+                    <a href="https://targonclimb.com/" target="_blank"><span class="game-name">Targon Climb</span><span class="game-category genre-ebk genre-lol">LoL EBK</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Duetle" src="images/duetle.png" />
-                    <a href="https://duetle.com" target="_blank"><span class="game-name">Duetle</span><span
-                            class="game-category">Word</span><span class="game-time">MIDNIGHT</span></a>
+                    <img alt="Duetle" src="images/duetle.gif" />
+                    <a href="https://duetle.com" target="_blank"><span class="game-name">Duetle</span><span class="game-category genre-word">Word</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Skillion" src="images/skillion.png" />
-                    <a href="https://skillion.net/" target="_blank"><span class="game-name">Skillion</span><span
-                            class="game-category">Trivia</span><span class="game-time">MIDNIGHT</span></a>
+                    <img alt="Skillion" src="images/skillion.gif" />
+                    <a href="https://skillion.net/" target="_blank"><span class="game-name">Skillion</span><span class="game-category genre-trivia">Trivia</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Doomscrillion" src="images/doomscrillion.png" />
+                    <img alt="Doomscrillion" src="images/doomscrillion.gif" />
                     <a href="https://forumhits.com/doomscrillion" target="_blank"><span
-                            class="game-name">Doomscrillion</span><span class="game-category">Chud EBK</span><span
-                            class="game-time">MIDNIGHT</span></a>
+                            class="game-name">Doomscrillion</span><span class="game-category genre-ebk">Chud EBK</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="CraftConnections" src="images/craftconnections.png" />
+                    <img alt="CraftConnections" src="images/craftconnections.gif" />
                     <a href="https://craftconnections.net/" target="_blank"><span
-                            class="game-name">CraftConnections</span><span class="game-category">MC
-                            Connections</span><span class="game-time">MIDNIGHT</span></a>
+                            class="game-name">CraftConnections</span><span class="game-category genre-puzzle">MC
+                            Connections</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Bracket City" src="images/bracketcity.gif" />
                     <a href="https://www.theatlantic.com/games/bracket-city/" target="_blank"><span
-                            class="game-name">Bracket City</span><span class="game-category">Word/Puzzle</span><span class="game-time">MIDNIGHT</span></a>
+                            class="game-name">Bracket City</span><span class="game-category genre-word genre-puzzle">Word/Puzzle</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Pokekrillion" src="images/pokekrillion.gif" />
                     <a href="https://www.pokekrillion.com/" target="_blank"><span
-                            class="game-name">Pokekrillion</span><span class="game-category">PokeEBK</span><span class="game-time">MIDNIGHT</span></a>
+                            class="game-name">Pokekrillion</span><span class="game-category genre-ebk">PokeEBK</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
             </div>
             
             <div class="section section-solo">
                 <h2>🥇 Solo Mode 🏆</h2>
                 <div class="game-entry">
-                    <img alt="Gerrymandle" src="images/gerrymandle.png" />
-                    <a href="https://gerrymandle.com/" target="_blank"><span class="game-name">Gerrymandle</span><span
-                            class="game-category">Puzzle</span></a>
+                    <img alt="Gerrymandle" src="images/gerrymandle.gif" />
+                    <a href="https://gerrymandle.com/" target="_blank"><span class="game-name">Gerrymandle</span><span class="game-category genre-puzzle">Puzzle</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="RNGdle" src="images/rngdle.png" />
-                    <a href="https://www.rngdle.com/" target="_blank"><span class="game-name">RNGdle</span><span
-                            class="game-category">Nothing</span></a>
+                    <img alt="RNGdle" src="images/rngdle.gif" />
+                    <a href="https://www.rngdle.com/" target="_blank"><span class="game-name">RNGdle</span><span class="game-category genre-other">Nothing</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Word500" src="images/word500.png" />
+                    <img alt="Word500" src="images/word500.gif" />
                     <a href="https://word500.com/game?mode=daily" target="_blank"><span
-                            class="game-name">Word500</span><span class="game-category">Word</span></a>
+                            class="game-name">Word500</span><span class="game-category genre-word">Word</span></a>
                 </div>
             </div>
         </div>
@@ -401,91 +419,75 @@
             <div class="section section-classic">
                 <h2>😎 Classic 👨‍🦼</h2>
                 <div class="game-entry">
-                    <img alt="Poople" src="images/poople.png" />
-                    <a href="https://poople.io/" target="_blank"><span class="game-name">Poople</span><span
-                            class="game-category">Word</span><span class="game-time">3AM</span></a>
+                    <img alt="Poople" src="images/poople.gif" />
+                    <a href="https://poople.io/" target="_blank"><span class="game-name">Poople</span><span class="game-category genre-word">Word</span><span class="game-time time-other">3AM</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Symble" src="images/symble.png" />
-                    <a href="https://www.symble.app/" target="_blank"><span class="game-name">Symble</span><span
-                            class="game-category">Word</span><span class="game-time">MIDNIGHT</span></a>
+                    <img alt="Symble" src="images/symble.gif" />
+                    <a href="https://www.symble.app/" target="_blank"><span class="game-name">Symble</span><span class="game-category genre-word">Word</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Betweenle" src="images/betweenle.png" />
-                    <a href="https://betweenle.com/" target="_blank"><span class="game-name">Betweenle</span><span
-                            class="game-category">Word</span><span class="game-time">MIDNIGHT</span></a>
+                    <img alt="Betweenle" src="images/betweenle.gif" />
+                    <a href="https://betweenle.com/" target="_blank"><span class="game-name">Betweenle</span><span class="game-category genre-word">Word</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Spelling Bee" src="images/spellingbee.gif" />
                     <a href="https://www.nytimes.com/puzzles/spelling-bee" target="_blank"><span
-                            class="game-name">Spelling Bee</span><span class="game-category">Word</span><span
-                            class="game-time">3AM</span></a>
+                            class="game-name">Spelling Bee</span><span class="game-category genre-word">Word</span><span class="game-time time-other">3AM</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Pyralinks" src="images/pyralinks.png" />
-                    <a href="https://www.pyralinks.com/" target="_blank"><span class="game-name">Pyralinks</span><span
-                            class="game-category">Word</span><span class="game-time">MIDNIGHT</span></a>
+                    <img alt="Pyralinks" src="images/pyralinks.gif" />
+                    <a href="https://www.pyralinks.com/" target="_blank"><span class="game-name">Pyralinks</span><span class="game-category genre-word">Word</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Scrandle" src="images/scrandle.png" />
-                    <a href="https://scrandle.com/" target="_blank"><span class="game-name">Scrandle</span><span
-                            class="game-category">Scrans</span><span class="game-time">7PM</span></a>
+                    <img alt="Scrandle" src="images/scrandle.gif" />
+                    <a href="https://scrandle.com/" target="_blank"><span class="game-name">Scrandle</span><span class="game-category genre-scrans">Scrans</span><span class="game-time time-other">7PM</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Squaredle" src="images/squaredle.gif" />
-                    <a href="https://squaredle.app/" target="_blank"><span class="game-name">Squaredle</span><span
-                            class="game-category">Word</span><span class="game-time">6AM</span></a>
+                    <a href="https://squaredle.app/" target="_blank"><span class="game-name">Squaredle</span><span class="game-category genre-word">Word</span><span class="game-time time-other">6AM</span></a>
                 </div>
             </div>
             <div class="section section-drewography">
                 <h2>🥠 Drewography 🚗</h2>
                 <div class="game-entry">
                     <img alt="Farflung" src="images/farflung.webp" />
-                    <a href="https://farflung.game/" target="_blank"><span class="game-name">Farflung</span><span
-                            class="game-category">Map EBK</span><span class="game-time">MIDNIGHT</span></a>
+                    <a href="https://farflung.game/" target="_blank"><span class="game-name">Farflung</span><span class="game-category genre-ebk">Map EBK</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Globle" src="images/globle.png" />
-                    <a href="https://globle.org/?" target="_blank"><span class="game-name">Globle</span><span
-                            class="game-category">Geography</span></a>
+                    <img alt="Globle" src="images/globle.gif" />
+                    <a href="https://globle.org/?" target="_blank"><span class="game-name">Globle</span><span class="game-category genre-geography">Geography</span></a>
                 </div>
                 <div class="game-entry">
-                    <img alt="Worldle" src="images/worldle.png" />
-                    <a href="https://worldle.teuteuf.fr/" target="_blank"><span class="game-name">Worldle</span><span
-                            class="game-category">Geography</span></a>
+                    <img alt="Worldle" src="images/worldle.gif" />
+                    <a href="https://worldle.teuteuf.fr/" target="_blank"><span class="game-name">Worldle</span><span class="game-category genre-geography">Geography</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="MapTap" src="images/maptap.png" />
-                    <a href="https://maptap.gg/" target="_blank"><span class="game-name">MapTap</span><span
-                            class="game-category">Geography</span><span class="game-time">MIDNIGHT</span></a>
+                    <a href="https://maptap.gg/" target="_blank"><span class="game-name">MapTap</span><span class="game-category genre-geography">Geography</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
             </div>
             <div class="section section-occasion">
                 <h2>😴 On Occasion 💤</h2>
                 <div class="game-entry">
                     <img alt="Dartle" src="images/dartle.png" />
-                    <a href="https://dartle.net/" target="_blank"><span class="game-name">Dartle</span><span
-                            class="game-category">Trivia</span><span class="game-time">MIDNIGHT</span></a>
+                    <a href="https://dartle.net/" target="_blank"><span class="game-name">Dartle</span><span class="game-category genre-trivia">Trivia</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Peakle" src="images/peakle.png" />
-                    <a href="https://peakle.net/" target="_blank"><span class="game-name">Peakle</span><span
-                            class="game-category">Trivia</span><span class="game-time">MIDNIGHT</span></a>
+                    <a href="https://peakle.net/" target="_blank"><span class="game-name">Peakle</span><span class="game-category genre-trivia">Trivia</span><span class="game-time time-midnight">☾ MIDNIGHT</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Parseword" src="images/parseword.png" />
-                    <a href="https://www.parseword.com/" target="_blank"><span class="game-name">Parseword</span><span
-                            class="game-category">Cryptic</span><span class="game-time">3AM</span></a>
+                    <a href="https://www.parseword.com/" target="_blank"><span class="game-name">Parseword</span><span class="game-category genre-cryptic">Cryptic</span><span class="game-time time-other">3AM</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Fridgle" src="images/fridgle.png" />
-                    <a href="https://fridgle.net/" target="_blank"><span class="game-name">Fridgle</span><span
-                            class="game-category">Poetry</span></a>
+                    <a href="https://fridgle.net/" target="_blank"><span class="game-name">Fridgle</span><span class="game-category genre-poetry">Poetry</span></a>
                 </div>
                 <div class="game-entry">
                     <img alt="Unkrillion" src="images/unkrillion.gif" />
-                    <a href="https://unkrillion.io/" target="_blank"><span class="game-name">Unkrillion</span><span
-                            class="game-category">Reverse EBK</span></a>
+                    <a href="https://unkrillion.io/" target="_blank"><span class="game-name">Unkrillion</span><span class="game-category genre-ebk">Reverse EBK</span></a>
                 </div>
             </div>
         </div>
